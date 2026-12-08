@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Electric Status</title>
+    <style>
+      body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 0;
+    background-color: #1a1a1a;
+    color: white;
+    font-family: sans-serif;
+}
+
+.box {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    min-height: 220px;
+    text-align: center;
+}
+
+.bulb {
+    width: 80px;
+    height: 80px;
+    border-radius: 50px;
+    margin: 0 auto 20px;
+    transition: 0.3s;
+}
+
+.off {
+    background-color: #555;
+    box-shadow: none;
+}
+
+.on {
+    background-color: #ffeb3b;
+    box-shadow: 0 0 30px #ffeb3b;
+}
+
+button {
+    padding: 10px 20px;
+    font-size: 16px;
+    cursor: pointer;
+    border: none;
+    border-radius: 6px;
+    background-color: #007bff;
+    color: white;
+}
+    </style>
+  </head>
+  <body>
+    <div class="box">
+      <div id="bulb" class="bulb off"></div>
+      <h2 id="statusText">Mei Lakte (off)</h2>
+      <button id="toggleBtn">Mei On/off Touduna khanggani</button>
+    </div>
+    <script>
+      const bulb = document.getElementById("bulb");
+const statusText = document.getElementById("statusText");
+const toggleBtn = document.getElementById("toggleBtn");
+
+let meiLaka = false;
+
+toggleBtn.addEventListener("click", () => {
+    meiLaka = !meiLaka;
+    if (meiLaka) {
+        bulb.classList.remove("off");
+        bulb.classList.add("on");
+        statusText.innerText = "Mei Lak-a (on) ";
+    } else {
+        bulb.classList.remove("on");
+        bulb.classList.add("off");
+        statusText.innerText = "Mei Lakte (off)";
+    }
+})
+    </script>
+  </body>
+</html>

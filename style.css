@@ -1,0 +1,44 @@
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 0;
+    background-color: #1a1a1a;
+    color: white;
+    font-family: sans-serif;
+}
+
+.box {
+    text-align: center;
+    padding: 30px;
+    border-radius: 12px;
+    background-color: #2c2c2c;
+}
+
+.bulb {
+    width: 80px;
+    height: 80px;
+    border-radius: 50px;
+    margin: 0 auto 20px;
+    transition: 0.3s;
+}
+
+.off {
+    background-color: #555;
+    box-shadow: none;
+}
+
+.on {
+    background-color: #ffeb3b;
+    box-shadow: 0 0 30px #ffeb3b;
+}
+
+button {
+    padding: 10px 20px;
+    font-size: 16px;
+    cursor: pointer;
+    border: none;
+    border-radius: 6px;
+    background-color: #007bff;
+    color: white;
+}
